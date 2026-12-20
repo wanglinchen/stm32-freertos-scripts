@@ -1,4 +1,4 @@
-# 公共工具发现逻辑，被 scripts\build、scripts\flash 下的脚本 dot-source 引用。
+﻿# 公共工具发现逻辑，被 scripts\build、scripts\flash 下的脚本 dot-source 引用。
 #   . "$PSScriptRoot\..\common.ps1"
 #
 # 约定：所有编译/烧录工具都来自仓库内的 tools/ 目录，不依赖 PATH 或系统安装。
